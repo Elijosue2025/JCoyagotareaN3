@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="JCoyagotareaN3.MainPage">
+
+    <Grid Padding="20" RowDefinitions="Auto,*,Auto">
+        
+        <!-- Header -->
+        <VerticalStackLayout Grid.Row="0" Spacing="10" Margin="0,40,0,0">
+            <Label Text="🔐" 
+                   FontSize="60" 
+                   HorizontalOptions="Center"/>
+            <Label Text="Iniciar Sesión" 
+                   FontSize="32" 
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="#333"/>
+        </VerticalStackLayout>
+
+        <!-- Form -->
+        <VerticalStackLayout Grid.Row="1" 
+                            Spacing="20" 
+                            VerticalOptions="Center"
+                            Padding="20">
+            
+            <Frame BorderColor="#DDD" 
+                   CornerRadius="10" 
+                   Padding="0"
+                   HasShadow="True">
+                <Entry x:Name="txtUsuario"
+                       Placeholder="Usuario"
+                       PlaceholderColor="#999"
+                       TextColor="#333"
+                       FontSize="16"
+                       Margin="15,10"/>
+            </Frame>
+
+            <Frame BorderColor="#DDD" 
+                   CornerRadius="10" 
+                   Padding="0"
+                   HasShadow="True">
+                <Entry x:Name="txtPassword"
+                       Placeholder="Contraseña"
+                       PlaceholderColor="#999"
+                       TextColor="#333"
+                       FontSize="16"
+                       IsPassword="True"
+                       Margin="15,10"/>
+            </Frame>
+
+            <Button x:Name="btnLogin"
+                    Text="INGRESAR"
+                    BackgroundColor="#4CAF50"
+                    TextColor="White"
+                    FontSize="18"
+                    FontAttributes="Bold"
+                    CornerRadius="10"
+                    HeightRequest="50"
+                    Clicked="OnLoginClicked"/>
+
+            <Label x:Name="lblMensaje"
+                   FontSize="14"
+                   TextColor="Red"
+                   HorizontalOptions="Center"
+                   IsVisible="False"/>
+        </VerticalStackLayout>
+
+        <!-- Footer -->
+        <Label Grid.Row="2" 
+               Text="Sistema de Autenticación v1.0"
+               FontSize="12"
+               TextColor="#999"
+               HorizontalOptions="Center"
+               Margin="0,0,0,20"/>
+    </Grid>
+
+</ContentPage>

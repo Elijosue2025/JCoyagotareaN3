@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="JCoyagotareaN3.WelcomePage"
+             Title="WelcomePage">
+   <Grid Padding="20" RowDefinitions="*,Auto,*">
+        
+        <VerticalStackLayout Grid.Row="1" 
+                            Spacing="30" 
+                            VerticalOptions="Center"
+                            HorizontalOptions="Center">
+            
+            <Label Text="✅" 
+                   FontSize="80" 
+                   HorizontalOptions="Center"/>
+            
+            <Label Text="¡Bienvenido!" 
+                   FontSize="36" 
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="#333"/>
+            
+            <Frame BorderColor="#4CAF50" 
+                   CornerRadius="15" 
+                   Padding="30,20"
+                   BackgroundColor="White"
+                   HasShadow="True">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Usuario conectado:" 
+                           FontSize="16" 
+                           TextColor="#666"
+                           HorizontalOptions="Center"/>
+                    <Label x:Name="lblUsuario"
+                           FontSize="28"
+                           FontAttributes="Bold"
+                           TextColor="#4CAF50"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button x:Name="btnCerrarSesion"
+                    Text="CERRAR SESIÓN"
+                    BackgroundColor="#F44336"
+                    TextColor="White"
+                    FontSize="16"
+                    FontAttributes="Bold"
+                    CornerRadius="10"
+                    WidthRequest="200"
+                    HeightRequest="50"
+                    Clicked="OnCerrarSesionClicked"/>
+        </VerticalStackLayout>
+
+        <Label Grid.Row="2" 
+               Text="Sesión iniciada correctamente"
+               FontSize="12"
+               TextColor="#999"
+               HorizontalOptions="Center"
+               VerticalOptions="End"
+               Margin="0,0,0,20"/>
+    </Grid>
+</ContentPage>
